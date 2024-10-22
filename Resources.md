@@ -1,6 +1,6 @@
 ### Math
 ***
-[The Continuity of Splines](https://www.youtube.com/watch?v=jvPPXbo87ds&ab_channel=FreyaHolm%C3%A9r)
+* [The Continuity of Splines](https://www.youtube.com/watch?v=jvPPXbo87ds&ab_channel=FreyaHolm%C3%A9r)
 
 ### Avoidance
 ***
