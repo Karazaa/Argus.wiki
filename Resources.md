@@ -1,6 +1,7 @@
 ### Math
 * [3D Math Primer](https://www.amazon.com/Primer-Graphics-Development-Wordware-Library-ebook/dp/B0026A6CJ0/ref=tmm_kin_swatch_0?_encoding=UTF8&dib_tag=se&dib=eyJ2IjoiMSJ9.CO00CcHd6M_OWJZDuAOt_w.eCL9-h5bOLmv_wl3EnOnxPeV0UuA2wcjB-wLb2Cqer0&qid=1729575183&sr=8-1)
 * [The Continuity of Splines](https://www.youtube.com/watch?v=jvPPXbo87ds&ab_channel=FreyaHolm%C3%A9r)
+* [Lerp smoothing is broken](https://www.youtube.com/watch?v=LSNQuFEDOyQ&t=684s)
 
 ***
 
