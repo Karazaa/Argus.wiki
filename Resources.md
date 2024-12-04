@@ -26,6 +26,7 @@
 ### Misc
 * [BBC Sounds](https://sound-effects.bbcrewind.co.uk/search?cat=Machines)
 * [Bjarne on Template Constraints in C++](https://www.stroustrup.com/bs_faq2.html#constraints)
+* [Intellisense Linter](https://learn.microsoft.com/en-us/cpp/ide/cpp-linter-overview?view=msvc-170)
 
 
 
