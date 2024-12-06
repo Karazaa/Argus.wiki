@@ -21,6 +21,7 @@
 * [Working with Data in Unreal Engine 5](https://www.youtube.com/watch?v=HOpyZ8552oA&ab_channel=UnrealEngine)
 * [Unreal Engine 5 Beginner Modeling Tutorial - Learn to Model Inside Unreal!](https://www.youtube.com/watch?v=9InU0xbX7l0&ab_channel=UNFGames)
 * [Memory Insights](https://dev.epicgames.com/documentation/en-us/unreal-engine/memory-insights-in-unreal-engine?application_version=5.0)
+* [How to Build](https://youtu.be/JOMrVMwGBso?si=E2_N50eY_7RF0jm4)
 
 ***
 
