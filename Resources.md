@@ -9,6 +9,8 @@
 * [RVO](https://gamma.cs.unc.edu/RVO2/)
 * [ORCA](https://gamma.cs.unc.edu/ORCA/)
 * [RVO2 Implementation](https://github.com/snape/RVO2/tree/main/src)
+* [How RVO and ORCA really work](https://www.gameaipro.com/GameAIPro3/GameAIPro3_Chapter19_RVO_and_ORCA_How_They_Really_Work.pdf)
+* [Hierarchical Group Navigation](https://www.gameaipro.com/GameAIPro2/GameAIPro2_Chapter20_Hierarchical_Architecture_for_Group_Navigation_Behaviors.pdf)
 
 ***
 
