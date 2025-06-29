@@ -27,6 +27,7 @@
 * [How to Build](https://youtu.be/JOMrVMwGBso?si=E2_N50eY_7RF0jm4)
 * [Editor Modules](https://dev.epicgames.com/documentation/en-us/unreal-engine/setting-up-editor-modules-for-customizing-the-editor-in-unreal-engine)
 * [IMGUI](https://github.com/VesCodes/ImGui)
+* [Custom Filtered Object Picker](https://dev.epicgames.com/community/learning/knowledge-base/R8jv/unreal-engine-creating-filtered-object-pickers)
 
 ***
 
