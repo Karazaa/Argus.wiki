@@ -3,6 +3,7 @@
 * [The Continuity of Splines](https://www.youtube.com/watch?v=jvPPXbo87ds&ab_channel=FreyaHolm%C3%A9r)
 * [Lerp Smoothing is Broken](https://www.youtube.com/watch?v=LSNQuFEDOyQ&t=684s)
 * [Gaussian Blur](https://stackoverflow.com/questions/1696113/how-do-i-gaussian-blur-an-image-without-using-any-in-built-gaussian-functions)
+* [Triangle Rasterization](https://www.sunshine2k.de/coding/java/TriangleRasterization/TriangleRasterization.html)
 
 ***
 
