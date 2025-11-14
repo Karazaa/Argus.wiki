@@ -31,7 +31,7 @@
 * [IMGUI](https://github.com/VesCodes/ImGui)
 * [Custom Filtered Object Picker](https://dev.epicgames.com/community/learning/knowledge-base/R8jv/unreal-engine-creating-filtered-object-pickers)
 * [Creating and Modifying Dynamic Textures](https://dev.epicgames.com/community/learning/tutorials/ow9v/unreal-engine-creating-a-runtime-editable-texture-in-c)
-* [Multi-Threading](https://dev.epicgames.com/community/learning/tutorials/BdmJ/unreal-engine-multithreading-techniques)
+* [Multithreading](https://dev.epicgames.com/community/learning/tutorials/BdmJ/unreal-engine-multithreading-techniques)
 * [Shader Development in Unreal](https://dev.epicgames.com/documentation/en-us/unreal-engine/shader-development-in-unreal-engine)
 * [Custom Material Expressions](https://dev.epicgames.com/documentation/en-us/unreal-engine/custom-material-expressions-in-unreal-engine) 
 ***
