@@ -34,6 +34,7 @@
 * [Multithreading](https://dev.epicgames.com/community/learning/tutorials/BdmJ/unreal-engine-multithreading-techniques)
 * [Shader Development in Unreal](https://dev.epicgames.com/documentation/en-us/unreal-engine/shader-development-in-unreal-engine)
 * [Custom Material Expressions](https://dev.epicgames.com/documentation/en-us/unreal-engine/custom-material-expressions-in-unreal-engine) 
+* [Custom BP Nodes](https://unrealist.org/custom-blueprint-nodes/)
 ***
 
 ### Misc
