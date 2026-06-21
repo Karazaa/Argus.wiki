@@ -5,6 +5,7 @@
 * [Giving Personality to Procedural Animations using Math](https://www.youtube.com/watch?v=KPoeNZZ6H4s)
 * [Gaussian Blur](https://stackoverflow.com/questions/1696113/how-do-i-gaussian-blur-an-image-without-using-any-in-built-gaussian-functions)
 * [Triangle Rasterization](https://www.sunshine2k.de/coding/java/TriangleRasterization/TriangleRasterization.html)
+* [Calculate View Frustrum](https://gamedev.stackexchange.com/questions/19774/determine-corners-of-a-specific-plane-in-the-frustum)
 
 ***
 
