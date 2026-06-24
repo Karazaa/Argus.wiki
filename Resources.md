@@ -39,6 +39,7 @@
 * [Custom BP Nodes](https://unrealist.org/custom-blueprint-nodes/)
 * [Don't Use Dynamic Material Instances](https://haukethiessen.com/why-you-shouldnt-use-dynamic-material-instances/)
 * [The Great Hitch Hunt](https://dev.epicgames.com/community/learning/tutorials/6XW8/unreal-engine-the-great-hitch-hunt-tracking-down-every-frame-drop#thegarbagecollectionhitch)
+* [Maximizing Your Game's Performance in Unreal Engine](https://www.youtube.com/watch?v=GuIav71867E)
 ***
 
 ### Misc
