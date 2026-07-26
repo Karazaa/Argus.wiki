@@ -51,6 +51,7 @@
 * [Intellisense Linter](https://learn.microsoft.com/en-us/cpp/ide/cpp-linter-overview?view=msvc-170)
 * [Jenkins](https://www.jenkins.io/)
 * [GitHub Actions Course](https://www.youtube.com/watch?v=Xwpi0ITkL3U)
+* [Reusable Workflows](https://docs.github.com/en/actions/how-tos/reuse-automations/reuse-workflows)
 
 
 
