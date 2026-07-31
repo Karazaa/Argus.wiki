@@ -43,6 +43,7 @@
 * [PSO Precaching](https://www.unrealengine.com/tech-blog/game-engines-and-shader-stuttering-unreal-engines-solution-to-the-problem)
 * [Profiling with Pirates](https://dev.epicgames.com/community/learning/tutorials/pYx6/unreal-engine-profiling-with-pirates-performance-plundered-from-a-real-game)
 * [Optimization Guidelines for UMG](https://dev.epicgames.com/documentation/unreal-engine/optimization-guidelines-for-umg-in-unreal-engine?application_version=5.8)
+* [Light Function Material Tutorial](https://www.youtube.com/watch?v=TTQeNjJ6-AU)
 ***
 
 ### Misc
